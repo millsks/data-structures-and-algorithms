@@ -317,6 +317,11 @@ A curated collection of online platforms, courses, and resources for learning da
 - **Features**: Comprehensive interview guide
 - **Best for**: Complete interview preparation
 
+**4. Firecode**
+- **URL**: [firecode.io](https://firecode.io)
+- **Features**: 1,500+ problems in 14 languages, system design and behavioral practice, and a learning engine that brings solved problems back before you forget them
+- **Best for**: Retaining what you practice over a long interview prep
+
 ---
 
 ## 🔧 Practice Tools
